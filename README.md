@@ -1,5 +1,7 @@
 # Bambu Studio MCP Server (`bambu-studio-mcp`)
 
+<img src="docs/logo.svg" alt="bambu-studio-mcp logo" width="120">
+
 Safe **Tier-1 Model Context Protocol (MCP)** server for automating and inspecting **Bambu Studio** on Windows (`stdio` transport).
 
 `bambu-studio-mcp` is a Windows-first `stdio` MCP server for three local Bambu Studio surfaces:
